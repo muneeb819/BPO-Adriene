@@ -21,7 +21,7 @@ faster-whisper>=1.0
 
 # Local neural voice (Piper/ONNX), the same engine as the browser console.
 # Fetch a voice once: python scripts/fetch_neural_voices.py
-piper-tts>=1.8
+piper-tts>=1.9.0
 onnxruntime>=1.17
 
 # --- optional cloud upgrades (uncomment the ones you have keys for) ----------
